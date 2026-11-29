@@ -13,6 +13,16 @@ Type Piano is a complete free desktop instrument for computer-keyboard, MIDI-con
 
 [Download Community Edition](https://hannes-software.com/type-piano/download/) · [Product guide](https://hannes-software.com/type-piano/) · [Help](https://hannes-software.com/type-piano/help/) · [Report a bug](https://github.com/hannes-wan/type-piano-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Hear & See It Live — Zero Subscription, 100% Offline
+
+**100% free offline 88-key sampled piano playable directly from your computer keyboard or MIDI controller with zero latency.**
+
+[![Watch Interactive Audio A/B Demo](https://img.shields.io/badge/▶_Hear_Live_Audio_A%2FB-Watch_Walkthrough-2563eb?style=for-the-badge)](https://hannes-software.com/watch/type-piano/?utm_source=github&utm_medium=readme&utm_campaign=type-piano-hero) [![YouTube Short](https://img.shields.io/badge/YouTube-10s_Ear_Test-dc2626?style=for-the-badge&logo=youtube)](https://hannes-software.com/watch/type-piano/)
+
+[![type-piano desktop workbench](https://hannes-software.com/assets/type-piano/screenshots/keyboard-performance-map-0d50f3a8d8.webp)](https://hannes-software.com/watch/type-piano/?utm_source=github&utm_medium=readme&utm_campaign=type-piano-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Type Piano 0.1.7
 
 | Platform | Package | Use it when |
