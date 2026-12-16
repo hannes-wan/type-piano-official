@@ -1,165 +1,67 @@
-# Type Piano
+# Type Piano | Free virtual piano app
 
-[![Complete App: Free](https://img.shields.io/badge/Complete_App-100%25_Free-16a34a?style=for-the-badge)](https://hannes-software.com/type-piano/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/type-piano/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/type-piano/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/type-piano/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/type-piano/)
+On a QWERTY keyboard, press <kbd>Z</kbd> <kbd>C</kbd> <kbd>B</kbd> together for C major. Add <kbd>M</kbd> and you’ll hear Cmaj7. Type Piano lights up each note on an 88-key piano and shows the name of the chord as you play.
 
-> Play an 88-key piano with the keyboard already under your hands.
+**[Download Free](https://hannes-software.com/type-piano/download/)** · [Watch demo](https://hannes-software.com/watch/type-piano/) · [Listen](https://hannes-software.com/type-piano/#media-samples)
 
-100% free virtual piano for Windows, macOS, and Linux — play 88 keys from your computer keyboard, MIDI controller, or screen with streamed grand-piano samples.
+![Type Piano showing Cmaj7 on Studio Grand. The four gold keys are C4, E4, G4 and B4, mapped to Z, C, B and M.](https://images.hannes-software.com/assets/type-piano/screenshots/keyboard-performance-map-6b323ceb7f.webp)
 
-Play a chord and its name appears above the keys. Hold Space for sustain. All four sounds work with your computer keyboard or a MIDI controller.
+Plug in a MIDI keyboard to play through your computer’s speakers or headphones. All four sounds are built in, so you can play offline without opening a DAW.
 
-**Type Piano is the complete application and is 100% free to download and use.** Complete Type Piano desktop application for Windows, macOS, and Linux—100% free forever with built-in streamed grand-piano samples and nothing locked behind a locked tier.
-
-[Download Free](https://hannes-software.com/type-piano/download/) · [Watch demo](https://hannes-software.com/watch/type-piano/) · [Product guide](https://hannes-software.com/type-piano/) · [Help](https://hannes-software.com/type-piano/help/) · [Report a bug](https://github.com/hannes-wan/type-piano-official/issues/new?template=bug_report.yml)
+[![Complete App: Free](https://img.shields.io/badge/Complete_App-100%25_Free-16a34a?style=for-the-badge)](https://hannes-software.com/type-piano/download/) [![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/type-piano/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/type-piano/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/type-piano/download/)
 
 ## Download Type Piano 0.1.11
 
-| Platform | Package | Use it when |
-| --- | --- | --- |
-| Linux x64 (APPIMAGE) | [type-piano-0.1.11-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [type-piano-0.1.11-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [type-piano-0.1.11-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-windows-x64-setup.exe) | Guided Windows installer |
+Type Piano is the complete application and is 100% free to download and use.
 
-Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/type-piano/download/).
+- **Linux x64 (AppImage)** [type-piano-0.1.11-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-linux-x64.AppImage) · 87.6 MiB
+- **macOS universal** [type-piano-0.1.11-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-macos-universal.dmg) · 101.4 MiB
+- **Windows x64** [type-piano-0.1.11-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-windows-x64-setup.exe) · 82.9 MiB
+
+[SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/type-piano/download/)
+
+## How to play piano on your computer keyboard
+
+Set **Octave** to **4** and turn on **Notes** and **Keys**. The note names appear above the letters. <kbd>Z</kbd> plays middle C. Play the white keys with **Z X C V B N M** and the black keys with **S D G H J**. The next octave starts at <kbd>Q</kbd>.
+
+| Chord | Press together | Notes you’ll hear |
+| --- | --- | --- |
+| C major | `Z C B` | C E G |
+| C minor | `Z D B` | C E♭ G |
+| Cmaj7 | `Z C B M` | C E G B |
+| Dm7 | `X V N Q` | D F A C |
+| Fmaj7 | `V N Q E` | F A C E |
+
+Keep **Z** and **B** down and swap **C** for **D** to hear the difference between major and minor. If a laptop misses one of the notes, hold **Space** and play the keys one at a time. Space works like a sustain pedal. **Esc** stops all sounding notes.
+
+Use **−** and **+** next to **Octave** to move both rows up or down. To reach a note outside the current two octaves, click it on the piano or drag across the keys.
+
+[See the keyboard map and octave controls](https://hannes-software.com/type-piano/help/overview/)
+
+## Hear the same chords on two pianos
+
+[Listen to Studio Grand and Felt Room](https://hannes-software.com/type-piano/#media-samples). The first clip plays a melody over held chords. The second breaks the same progression into arpeggios on a softer piano.
+
+![Felt Room in the light theme with X, V, N and Q held down. The chord display reads Dm7.](https://images.hannes-software.com/assets/type-piano/screenshots/felt-room-light-theme-360ce8edcc.webp)
+
+**Studio Grand** and **Felt Room** use Alexander Holm’s Salamander Grand Piano V3 recordings, with SFZ mapping by Markus Fiedler (CC BY 3.0). For an electric piano, choose **Classic EP**. Try **Glass Piano** for a bell-like attack that rings over the next chord.
+
+![Glass Piano holding Fmaj7 after the keys are released. The green Sustain light is on.](https://images.hannes-software.com/assets/type-piano/screenshots/sound-engine-lineup-50f3a78c91.webp)
+
+## How do I connect a MIDI keyboard?
+
+Connect the keyboard to your computer and choose it in the MIDI menu at the top right. Press a key gently, then play it harder. Type Piano follows the velocity sent by your controller. When you play from the computer keyboard, use the **Velocity** dial to set how hard each note strikes.
+
+- **The keys light up but I hear nothing.** Choose your speakers or headphones in the output menu beside the MIDI menu, then check **Volume**.
+- **Only the computer keys work.** Check that your controller’s name has replaced **Disconnected** in the MIDI menu.
+- **Notes keep ringing.** Release **Space** and your pedal, then check the **Sustain** switch above the highest keys.
 
 ## System requirements
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE. New releases ship as AppImage.
 - **macOS:** a current 64-bit macOS release.
-- **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
-## Why Type Piano exists
+[Type Piano help](https://hannes-software.com/type-piano/help/) · [Report a bug](https://github.com/hannes-wan/type-piano-official/issues/new?template=bug_report.yml) · [Private support](mailto:support@hannes-software.com) · [Security reports](SECURITY.md)
 
-Built for immediate playing with built-in sound rather than silent MIDI routing, account setup, or a browser tab. Type Piano connects computer keys, MIDI input, and on-screen keys to one responsive native piano engine—100% free forever.
-
-> **Free product boundary:** Type Piano is the complete product and is 100% free. There is no optional tier, activation path, or feature gate.
-
-### Play chords on your computer keyboard
-
-Open Type Piano and try a chord. The notes light up on the 88-key display and the chord name appears above the keys.
-
-### Three inputs, one performance model
-
-Play from the computer keyboard, a native MIDI input, or the full on-screen A0-C8 keyboard. Every path feeds the same note ownership, velocity, sustain, and key-state logic.
-
-### Four technically distinct instruments
-
-Choose streamed Studio Grand or Felt Room sample voices, a velocity-responsive FM Classic EP, or the additive Glass Piano instead of disguising one patch behind four names.
-
-### Expressive local audio
-
-The realtime engine supports velocity layers, sustain, release behavior, resonance, pedal samples, device-rate playback, and bounded sample streaming without loading the whole piano library into memory.
-
-### Play without a controller
-
-- Use the letter keys on your computer or click and drag across the notes on screen.
-- Hold down sustain to let one chord ring while you find the next shape.
-
-### Choose the piano sound
-
-- Compare Studio Grand and Felt Room on the same melody. Try Classic EP for an electric piano or Glass Piano for a brighter sound.
-- Set the volume and velocity to suit the part.
-
-### Connect a MIDI keyboard
-
-- Select your MIDI input to play the built-in piano sounds with a controller.
-- All four sounds, the chord display and MIDI input are included in the free app.
-
-## The complete application is free
-
-- Full 88-key A0-C8 keyboard
-- Live OLED harmonic visualizer with chord detection
-- Computer-keyboard, native MIDI, and pointer glissando input
-- Studio Grand, Felt Room, Classic EP, and Glass Piano
-- Studio rotary Volume & Velocity knobs and tactile sustain
-- Velocity, sustain, release, resonance, and pedal behavior
-- 10 built-in desktop interface languages
-- Obsidian Studio dark, Porcelain Atelier light, and system themes with 80%–150% scaling
-
-There is no separate edition, subscription, account requirement, activation key, or locked capability. Type Piano is the complete free application.
-
-## See the real desktop workflow
-
-### Play Cmaj7 on the computer keyboard
-
-![Play Cmaj7 on the computer keyboard — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/keyboard-performance-map-84414e09cb.webp)
-
-The highlighted keys show C, E, G and B with Studio Grand selected.
-
-### Glass Piano with sustain
-
-![Glass Piano with sustain — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/sound-engine-lineup-80aed14de9.webp)
-
-Switch among four sounds above the keyboard. The sustain pedal holds Fmaj7 here.
-
-### Felt Room in the light theme
-
-![Felt Room in the light theme — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/felt-room-light-theme-c9488b9179.webp)
-
-The complete instrument in the light appearance with the warm Felt Room sampled voice selected.
-
-## Local-first by design
-
-Type Piano is a desktop workflow. Your working files stay on the machine unless you deliberately export or share them. The product page documents the exact capability boundary so the focused workflow can be evaluated on real evidence.
-
-## Documentation
-
-- [Play C major with Z, C and B on your computer keyboard](https://hannes-software.com/type-piano/help/overview/)
-
-## Frequently asked questions
-
-<details>
-<summary><strong>Is Type Piano free?</strong></summary>
-
-Yes. Play all four instruments with your computer keyboard, a MIDI controller or the on-screen keys. No account required.
-
-</details>
-
-<details>
-<summary><strong>Can I play Type Piano with a computer keyboard?</strong></summary>
-
-Yes. The typing layout provides a compact playable range with octave movement, selectable velocity, and Space as temporary sustain. The on-screen keyboard also supports direct pointer playing and glissando across the full A0-C8 display.
-
-</details>
-
-<details>
-<summary><strong>Does Type Piano support a MIDI keyboard and sustain pedal?</strong></summary>
-
-Yes. Type Piano reads native system MIDI input, note velocity, and sustain-pedal CC64 messages. The controller must first be visible to the operating system; device availability and driver behavior still depend on the host setup.
-
-</details>
-
-<details>
-<summary><strong>What is the difference between the four instruments?</strong></summary>
-
-Studio Grand and Felt Room use two versions of the same sampled piano. Classic EP is an FM electric piano that responds to how hard you play. Glass Piano builds its sound with additive synthesis.
-
-</details>
-
-<details>
-<summary><strong>Does playing Type Piano require an internet connection or account?</strong></summary>
-
-No. The installer includes all four instruments. You can play offline without an account.
-
-</details>
-
-<details>
-<summary><strong>Can I load Type Piano in a DAW or record a performance?</strong></summary>
-
-Type Piano runs as a standalone instrument. You can play it without a DAW. It has no plug-in version or built-in recorder.
-
-</details>
-
-## Community, support, and security
-
-- Bugs: [open a structured bug report](https://github.com/hannes-wan/type-piano-official/issues/new?template=bug_report.yml)
-- Ideas: [request a focused workflow improvement](https://github.com/hannes-wan/type-piano-official/issues/new?template=feature_request.yml)
-- Product help: [documentation and troubleshooting](https://hannes-software.com/type-piano/help/)
-- Private support: [support@hannes-software.com](mailto:support@hannes-software.com)
-- Security reports: follow [SECURITY.md](SECURITY.md); do not post sensitive files, credentials, patient data, or private captures in public issues.
-
-## Official repository
-
-This is the official public distribution and community repository for Type Piano: verified release links, current screenshots, documentation routes, issue intake, and security guidance. Product development happens in a private workspace; public issues here are the right place to report reproducible product behavior and request focused improvements.
+Hannes Software publishes Type Piano installers here. The [software license](LICENSE.md) covers use and redistribution.
