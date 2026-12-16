@@ -7,28 +7,26 @@
 
 100% free virtual piano for Windows, macOS, and Linux — play 88 keys from your computer keyboard, MIDI controller, or screen with streamed grand-piano samples.
 
-Type Piano is a 100% free native desktop 88-key piano for Windows, macOS, and Linux—playable straight from your computer keyboard, MIDI controller, or screen with built-in streamed grand-piano samples, expressive sustain, and four distinct sound engines.
+Play a chord and its name appears above the keys. Hold Space for sustain. All four sounds work with your computer keyboard or a MIDI controller.
 
 **Type Piano is the complete application and is 100% free to download and use.** Complete Type Piano desktop application for Windows, macOS, and Linux—100% free forever with built-in streamed grand-piano samples and nothing locked behind a locked tier.
 
 [Download Free](https://hannes-software.com/type-piano/download/) · [Watch demo](https://hannes-software.com/watch/type-piano/) · [Product guide](https://hannes-software.com/type-piano/) · [Help](https://hannes-software.com/type-piano/help/) · [Report a bug](https://github.com/hannes-wan/type-piano-official/issues/new?template=bug_report.yml)
 
-## Download Type Piano 0.1.8
+## Download Type Piano 0.1.11
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [type-piano-0.1.8-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.8/type-piano-0.1.8-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [type-piano-0.1.8-linux-x64.deb](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.8/type-piano-0.1.8-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [type-piano-0.1.8-linux-x64.rpm](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.8/type-piano-0.1.8-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| macOS universal | [type-piano-0.1.8-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.8/type-piano-0.1.8-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [type-piano-0.1.8-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.8/type-piano-0.1.8-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [type-piano-0.1.11-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [type-piano-0.1.11-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [type-piano-0.1.11-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/type-piano/download/).
 
 ## System requirements
 
 - **Windows:** Windows 10 or Windows 11 on x64.
-- **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE. New releases ship as AppImage.
 - **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
@@ -38,9 +36,9 @@ Built for immediate playing with built-in sound rather than silent MIDI routing,
 
 > **Free product boundary:** Type Piano is the complete product and is 100% free. There is no optional tier, activation path, or feature gate.
 
-### The fastest route from a desk to an expressive piano sound.
+### Play chords on your computer keyboard
 
-Type Piano is small in workflow and serious in implementation: native input, shared performance state, a dedicated realtime synth, and a source-attested sample bank work as one instrument.
+Open Type Piano and try a chord. The notes light up on the 88-key display and the chord name appears above the keys.
 
 ### Three inputs, one performance model
 
@@ -54,28 +52,20 @@ Choose streamed Studio Grand or Felt Room sample voices, a velocity-responsive F
 
 The realtime engine supports velocity layers, sustain, release behavior, resonance, pedal samples, device-rate playback, and bounded sample streaming without loading the whole piano library into memory.
 
-### Start playing without a MIDI controller
+### Play without a controller
 
-- The computer keyboard becomes a compact two-row performance layout with octave movement, velocity control, and temporary sustain.
-- Pointer input covers the full 88-key visual keyboard and supports glissando instead of reducing the screen to isolated buttons.
-- Live key states show held and sustained notes so the display follows the performance rather than decorating it.
+- Use the letter keys on your computer or click and drag across the notes on screen.
+- Hold down sustain to let one chord ring while you find the next shape.
 
-### Connect a controller when touch matters
+### Choose the piano sound
 
-- Native MIDI input carries note velocity and sustain-pedal messages into the same engine used by the computer and screen keyboards.
-- Stable input ownership prevents one input source from silencing a note that another source is still holding.
-- Device state and recoverable connection notices remain visible instead of silently dropping the performance path.
+- Compare Studio Grand and Felt Room on the same melody. Try Classic EP for an electric piano or Glass Piano for a brighter sound.
+- Set the volume and velocity to suit the part.
 
-### A piano bank designed for streaming
+### Connect a MIDI keyboard
 
-- Studio Grand and Felt Room use a verified Salamander Grand Piano V3 bank with velocity, release, resonance, and pedal material.
-- Samples are discovered and streamed through bounded voices; the complete bank is not copied into process memory at launch.
-- Every release package must preserve the pinned attribution notice and canonical Creative Commons legal text alongside the bank.
-
-### The complete application is free
-
-- All four instruments, all three input methods, the full 88-key range, themes, language choices, and settings persistence are included.
-- Available for Windows x64 (.exe and Microsoft Store), macOS Universal (Apple Silicon & Intel .dmg and Mac App Store), and Linux x64 (AppImage, DEB, and RPM), with published SHA-256 checksums on the official download page.
+- Select your MIDI input to play the built-in piano sounds with a controller.
+- All four sounds, the chord display and MIDI input are included in the free app.
 
 ## The complete application is free
 
@@ -92,21 +82,21 @@ There is no separate edition, subscription, account requirement, activation key,
 
 ## See the real desktop workflow
 
-### Computer keyboard performance
+### Play Cmaj7 on the computer keyboard
 
-![Computer keyboard performance — Type Piano](https://hannes-software.com/assets/type-piano/screenshots/keyboard-performance-map-de55d03477.webp)
+![Play Cmaj7 on the computer keyboard — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/keyboard-performance-map-84414e09cb.webp)
 
-A sustained C-major chord held from the two-row typing-keyboard layout, with live key states on the 88-key instrument.
+The highlighted keys show C, E, G and B with Studio Grand selected.
 
-### Four distinct sound engines
+### Glass Piano with sustain
 
-![Four distinct sound engines — Type Piano](https://hannes-software.com/assets/type-piano/screenshots/sound-engine-lineup-7ef8b3e721.webp)
+![Glass Piano with sustain — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/sound-engine-lineup-80aed14de9.webp)
 
-The piano library open over the stage: Studio Grand, Felt Room, Classic EP, and Glass Piano.
+Switch among four sounds above the keyboard. The sustain pedal holds Fmaj7 here.
 
 ### Felt Room in the light theme
 
-![Felt Room in the light theme — Type Piano](https://hannes-software.com/assets/type-piano/screenshots/felt-room-light-theme-f15f973d00.webp)
+![Felt Room in the light theme — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/felt-room-light-theme-c9488b9179.webp)
 
 The complete instrument in the light appearance with the warm Felt Room sampled voice selected.
 
@@ -116,14 +106,14 @@ Type Piano is a desktop workflow. Your working files stay on the machine unless 
 
 ## Documentation
 
-- [Type Piano performance and setup guide](https://hannes-software.com/type-piano/help/overview/)
+- [Play C major with Z, C and B on your computer keyboard](https://hannes-software.com/type-piano/help/overview/)
 
 ## Frequently asked questions
 
 <details>
-<summary><strong>Is the complete Type Piano application free?</strong></summary>
+<summary><strong>Is Type Piano free?</strong></summary>
 
-Yes. Type Piano is 100% free — the complete application with all four instruments, all three input methods, the full 88-key range, sustain, themes, languages, scaling, and settings persistence is included. There is no separate edition, subscription, checkout, account, activation key, or feature gate.
+Yes. Play all four instruments with your computer keyboard, a MIDI controller or the on-screen keys. No account required.
 
 </details>
 
@@ -144,21 +134,21 @@ Yes. Type Piano reads native system MIDI input, note velocity, and sustain-pedal
 <details>
 <summary><strong>What is the difference between the four instruments?</strong></summary>
 
-Studio Grand and Felt Room stream two presentations of the verified piano sample bank. Classic EP is a velocity-responsive FM electric piano, while Glass Piano is an additive synthesized voice. They are distinct engines, not four labels on one preset.
-
-</details>
-
-<details>
-<summary><strong>Which acoustic-piano samples does Type Piano use?</strong></summary>
-
-The sampled voices use Salamander Grand Piano V3 recordings by Alexander Holm under CC BY 3.0. Packages must include the pinned attribution notice and legal text, and the bank is staged through an integrity and provenance gate.
+Studio Grand and Felt Room use two versions of the same sampled piano. Classic EP is an FM electric piano that responds to how hard you play. Glass Piano builds its sound with additive synthesis.
 
 </details>
 
 <details>
 <summary><strong>Does playing Type Piano require an internet connection or account?</strong></summary>
 
-No account or cloud performance service is required. Key events, MIDI messages, audio rendering, sample streaming, and interface preferences stay in the local desktop workflow.
+No. The installer includes all four instruments. You can play offline without an account.
+
+</details>
+
+<details>
+<summary><strong>Can I load Type Piano in a DAW or record a performance?</strong></summary>
+
+Type Piano runs as a standalone instrument. You can play it without a DAW. It has no plug-in version or built-in recorder.
 
 </details>
 
