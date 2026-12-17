@@ -17,7 +17,7 @@
 
 [Why Type Piano](#why-type-piano) · [Comparison](#how-type-piano-compares) · [QWERTY Map](#visual-qwerty-piano-map-29-keys-c4e6) · [Chord Cookbook](#playable-chord--progression-cookbook) · [4 Sound Engines](#four-technically-distinct-sound-engines) · [USB MIDI Setup](#connecting-a-usb-midi-keyboard--sustain-pedal) · [Downloads](#downloads) · [FAQ](#frequently-asked-questions)
 
-![Type Piano showing Cmaj7 on Studio Grand. The four gold keys are C4, E4, G4 and B4, mapped to Z, C, B and M.](https://images.hannes-software.com/assets/type-piano/screenshots/keyboard-performance-map-6b323ceb7f.webp)
+![Type Piano showing Cmaj7 on Studio Grand. The four gold keys are C4, E4, G4 and B4, mapped to Z, C, B and M.](https://images.hannes-software.com/assets/type-piano/screenshots/keyboard-performance-map-84414e09cb.webp)
 
 <sub><strong>Studio Grand</strong> in the <strong>Obsidian Studio</strong> dark console — holding <code>Z C B M</code> (C4 · E4 · G4 · B4) lights up all four keys and displays <strong>C maj7</strong> live on the OLED harmonic analyzer.</sub>
 
@@ -168,13 +168,13 @@ Type Piano does not disguise one flat sample behind four EQ presets. Each voice 
 
 Switch between **Obsidian Studio** (dark), **Porcelain Atelier** (light), and **System** appearance in Settings, scale the interface from `80%` to `150%`, and choose from **10 built-in desktop interface languages**.
 
-![Felt Room in the light theme with X, V, N and Q held down. The chord display reads Dm7.](https://images.hannes-software.com/assets/type-piano/screenshots/felt-room-light-theme-360ce8edcc.webp)
+![Felt Room in the light theme with X, V, N and Q held down. The chord display reads Dm7.](https://images.hannes-software.com/assets/type-piano/screenshots/felt-room-light-theme-c9488b9179.webp)
 
 ### Held vs. Pedal-Sustained Keys — `Glass Piano` Holding `Fmaj7`
 
 Notice the visual feedback below: the fingers have already lifted off `V N Q E`, yet the **Sustain** rocker switch LED is glowing green, the OLED display reads **`F maj7` · `SUSTAIN`**, and the front edge of `F4 · A4 · C5 · E5` glows cyan while the status bar reports `Sustain | 4 Active notes · 4 voices · 44.1 kHz`.
 
-![Glass Piano holding Fmaj7 after the keys are released. The green Sustain light is on.](https://images.hannes-software.com/assets/type-piano/screenshots/sound-engine-lineup-50f3a78c91.webp)
+![Glass Piano holding Fmaj7 after the keys are released. The green Sustain light is on.](https://images.hannes-software.com/assets/type-piano/screenshots/sound-engine-lineup-80aed14de9.webp)
 
 ---
 
@@ -209,13 +209,13 @@ Looking for straightforward **piano software for a MIDI keyboard** without booti
 
 <div id="downloads"></div>
 
-## Download Type Piano 0.1.11
+## Download Type Piano 0.1.12
 
 Type Piano is the complete application and is 100% free to download and use.
 
-- **Linux x64 (AppImage)** [type-piano-0.1.11-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-linux-x64.AppImage) · 87.6 MiB
-- **macOS universal** [type-piano-0.1.11-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-macos-universal.dmg) · 101.4 MiB
-- **Windows x64** [type-piano-0.1.11-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.11/type-piano-0.1.11-windows-x64-setup.exe) · 82.9 MiB
+- **Linux x64 (AppImage)** [type-piano-0.1.12-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.12/type-piano-0.1.12-linux-x64.AppImage) · 12.4 MiB
+- **macOS universal** [type-piano-0.1.12-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.12/type-piano-0.1.12-macos-universal.dmg) · 22.5 MiB
+- **Windows x64** [type-piano-0.1.12-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.12/type-piano-0.1.12-windows-x64-setup.exe) · 10.2 MiB
 
 [SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/type-piano/download/)
 
