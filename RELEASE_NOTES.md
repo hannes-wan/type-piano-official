@@ -1,8 +1,8 @@
 **Type Piano Community Edition is the complete application and is free to download and use.**
 
-Type Piano 0.1.13: Updated suite catalog & cross-platform piano polish.
+Type Piano 0.1.14: 88-key piano real-time audio headroom & cross-OS stability.
 
-- Synced the integrated 88-key piano studio suite catalog to all 20 current Hannes Software products with localized descriptions and icons across all 10 languages.
-- Refined cross-platform keyboard and MIDI input responsiveness, WGPU/Glow rendering reliability, and native packaging contracts.
+- Upgraded shared real-time DSP math and hardware FTZ/DAZ denormal protection for cleaner 88-key piano sample and synth audio headroom with lower CPU usage.
+- Improved Win32 frame presentation and macOS floating-window responsiveness across keyboard, MIDI, and pointer input sessions.
 
 For features and platform downloads, see the official [Type Piano product page](https://hannes-software.com/type-piano/).
