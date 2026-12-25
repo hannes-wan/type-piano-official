@@ -13,13 +13,13 @@ Play a chord and its name appears above the keys. Hold Space for sustain. All fo
 
 [Download Free](https://hannes-software.com/type-piano/download/) · [Watch demo](https://hannes-software.com/watch/type-piano/) · [Product guide](https://hannes-software.com/type-piano/) · [Help](https://hannes-software.com/type-piano/help/) · [Report a bug](https://github.com/hannes-wan/type-piano-official/issues/new?template=bug_report.yml)
 
-## Download Type Piano 0.1.14
+## Download Type Piano 0.1.15
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [type-piano-0.1.14-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.14/type-piano-0.1.14-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [type-piano-0.1.14-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.14/type-piano-0.1.14-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [type-piano-0.1.14-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.14/type-piano-0.1.14-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [type-piano-0.1.15-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.15/type-piano-0.1.15-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [type-piano-0.1.15-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.15/type-piano-0.1.15-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [type-piano-0.1.15-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.15/type-piano-0.1.15-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/type-piano/download/).
 
@@ -84,19 +84,19 @@ There is no separate edition, subscription, account requirement, activation key,
 
 ### Play Cmaj7 on the computer keyboard
 
-![Play Cmaj7 on the computer keyboard — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/keyboard-performance-map-84414e09cb.webp)
+![Play Cmaj7 on the computer keyboard — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/keyboard-performance-map-a2693ac6ab.webp)
 
 The highlighted keys show C, E, G and B with Studio Grand selected.
 
 ### Glass Piano with sustain
 
-![Glass Piano with sustain — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/sound-engine-lineup-80aed14de9.webp)
+![Glass Piano with sustain — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/sound-engine-lineup-f24da1f13b.webp)
 
 Switch among four sounds above the keyboard. The sustain pedal holds Fmaj7 here.
 
 ### Felt Room in the light theme
 
-![Felt Room in the light theme — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/felt-room-light-theme-c9488b9179.webp)
+![Felt Room in the light theme — Type Piano](https://images.hannes-software.com/assets/type-piano/screenshots/felt-room-light-theme-df6f657546.webp)
 
 The complete instrument in the light appearance with the warm Felt Room sampled voice selected.
 
