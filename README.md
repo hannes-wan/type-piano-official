@@ -7,19 +7,19 @@
 
 100% free virtual piano app for Windows, macOS & Linux. Play piano on computer keyboard or MIDI controller with live chord names and four built-in sounds.
 
-Play a chord and its name appears above the keys. Hold Space for sustain. All four sounds work with your computer keyboard or a MIDI controller.
+Use your typing keyboard or a MIDI controller. This free desktop piano lets you replay up to the last 30 seconds and save the notes as MIDI.
 
 **Type Piano is the complete application and is 100% free to download and use.** Complete Type Piano desktop application for Windows, macOS, and Linux—100% free forever with built-in streamed grand-piano samples and nothing locked behind a locked tier.
 
 [Download Free](https://hannes-software.com/type-piano/download/) · [Watch demo](https://hannes-software.com/watch/type-piano/) · [Product guide](https://hannes-software.com/type-piano/) · [Help](https://hannes-software.com/type-piano/help/) · [Report a bug](https://github.com/hannes-wan/type-piano-official/issues/new?template=bug_report.yml)
 
-## Download Type Piano 0.1.15
+## Download Type Piano 0.1.16
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [type-piano-0.1.15-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.15/type-piano-0.1.15-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [type-piano-0.1.15-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.15/type-piano-0.1.15-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [type-piano-0.1.15-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.15/type-piano-0.1.15-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [type-piano-0.1.16-linux-x64.AppImage](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.16/type-piano-0.1.16-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [type-piano-0.1.16-macos-universal.dmg](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.16/type-piano-0.1.16-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [type-piano-0.1.16-windows-x64-setup.exe](https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.16/type-piano-0.1.16-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/type-piano/download/).
 
@@ -106,7 +106,7 @@ Type Piano is a desktop workflow. Your working files stay on the machine unless 
 
 ## Documentation
 
-- [Play C major with Z, C and B on your computer keyboard](https://hannes-software.com/type-piano/help/overview/)
+- [Play C major on your computer keyboard and save the phrase as MIDI](https://hannes-software.com/type-piano/help/overview/)
 
 ## Frequently asked questions
 

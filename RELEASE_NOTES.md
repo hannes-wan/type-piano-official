@@ -1,8 +1,8 @@
 **Type Piano Community Edition is the complete application and is free to download and use.**
 
-Type Piano 0.1.15 · Keep the phrase you just played
+Type Piano 0.1.16 · Hear what the sustain pedal does
 
-- Replay up to the last 30 seconds and save the phrase as MIDI. Listening back does not add a second copy to the recording.
-- If no MIDI keyboard is selected, a failed scan no longer reports a lost connection. You can still play from the computer keyboard. Refresh the list from the MIDI menu.
+- Open the new guide with the compass button. Play a white key, then try it again while holding Space to hear the difference.
+- Closing Settings, Shortcuts or About returns keyboard focus to the button you used to open it.
 
 For features and platform downloads, see the official [Type Piano product page](https://hannes-software.com/type-piano/).
